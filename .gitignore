@@ -1,0 +1,43 @@
+# 密钥与本地配置
+.env
+*.env
+!.env.example
+
+# 数据与索引（教材版权与体积原因不进仓库，见 README 重建说明）
+Learning_Assistant/db/
+db/
+*.db
+*.sqlite
+*.sqlite3
+index.faiss
+index.pkl
+*.faiss
+
+# 生成物
+generated_graphs/
+*.png
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# 备份与本地文件
+*.bak
+*_backup*/
+db_backup*/
+.venv/
+venv/
+.DS_Store
+eval/results.jsonl
+
+# 已弃用且含历史硬编码的旧入口，永不进仓库
+pipelines.py
+pipelines/
+env_utils.py
+*.pdf
+
+# 本地归档（备份/嵌套副本/弃用文件）
+_archive_*/
+.idea/
+.langgraph_api/
+*.index

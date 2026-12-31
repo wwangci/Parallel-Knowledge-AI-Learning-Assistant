@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/langchain-ai/langgraph/main/langgraph.schema.json",
+  "version": "0.0.1",
+
+  "graphs": {
+    "assistant": {
+      "type": "python",
+      "path": "Learning_Assistant/main.py:graph",
+      "handler": "graph"
+    }
+  },
+
+  "dependencies": {
+    "python": ">=3.9",
+    "packages": [
+      "langgraph",
+      "langchain",
+      "langchain-core",
+      "langchain-community",
+      "langchain-huggingface",
+      "faiss-cpu",
+      "sentence-transformers",
+      "beautifulsoup4",
+      "requests",
+      "pypdf"
+    ]
+  },
+
+  "env": ".env"
+}

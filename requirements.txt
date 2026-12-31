@@ -1,0 +1,30 @@
+# 毕设 v2 依赖（2026-12-29 修正：删重复 setuptools、补 faiss-cpu、
+# locustio==0.999 改为真实包名 locust、新增混合检索依赖）
+# 说明：原有版本号为项目实际环境版本，未逐个核验 PyPI；新装环境若某版
+# 本找不到，把该行改成 >= 下限即可。locust 仅压测用，可不装。
+fastapi==0.136.1
+graphviz==0.21
+langchain==1.2.17
+langchain_community==0.4.1
+langchain_core==1.3.3
+langchain_huggingface==1.2.2
+langchain_openai==1.2.1
+langchain_text_splitters==1.1.2
+langgraph==1.1.10
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+jieba>=0.42
+numpy==2.4.4
+pdfplumber==0.11.9
+pydantic==2.13.4
+python-dotenv==1.2.2
+Requests==2.33.1
+scikit_learn==1.8.0
+sentence_transformers==5.2.0
+setuptools==80.9.0
+typing_extensions==4.15.0
+uvicorn==0.46.0
+# 压测（可选）
+locust>=2.20
+# MCP Server（第18项，可选；不装不影响主服务，mcp_server.py 会给安装提示）
+mcp>=1.0
